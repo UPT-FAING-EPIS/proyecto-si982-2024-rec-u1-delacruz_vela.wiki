@@ -14,7 +14,7 @@ El sistema se visualiza como una herramienta esencial para mejorar la eficiencia
 
 ## Definiciones y Siglas
 - **SGED**: Sistema de Gestión y Evaluación de Docentes.
-- **UNJBG**: Universidad Nacional Jorge Basadre Grohmann.
+- **UPT**: Universidad Privada de Tacna
 
 ## Páginas de la Wiki
 - [Home](#)
