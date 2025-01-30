@@ -1,7 +1,5 @@
 # Proyecto SI982-2024 - Sistema de Gestión y Evaluación de Docentes
 
-# Sistema de Gestión y Evaluación de Docentes
-
 Bienvenido a la Wiki del **Sistema de Gestión y Evaluación de Docentes**, un proyecto desarrollado para la Escuela de Odontología de la Universidad Nacional Jorge Basadre Grohmann.
 
 ## Objetivo
