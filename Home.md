@@ -14,5 +14,7 @@ El sistema tiene como objetivo mejorar la gestión administrativa y la calidad e
 - [Instalación](Instalación)
 - [Uso](Uso)
 - [Contribución](Contribución)
+- [Estándares y Normativas](Estandares-y-Normativas)
+- [Conclusiones y Recomendaciones](Conclusiones-y-Recomendaciones)
 
 
