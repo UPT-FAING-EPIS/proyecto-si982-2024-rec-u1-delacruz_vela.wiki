@@ -8,10 +8,11 @@ Bienvenido a la Wiki del **Sistema de Gestión y Evaluación de Docentes**, un p
 El sistema tiene como objetivo mejorar la gestión administrativa y la calidad educativa mediante la automatización de procesos relacionados con la evaluación y gestión del personal docente.
 
 ## Páginas de la Wiki
-- [Introducción](#)
-- [Requerimientos](#)
-- [Roadmap](#)
-- [Instalación](#)
-- [Uso](#)
-- [Contribución](#)
+- [Introducción](Introducción)
+- [Requerimientos](Requerimientos)
+- [Roadmap](Roadmap)
+- [Instalación](Instalación)
+- [Uso](Uso)
+- [Contribución](Contribución)
+
 
