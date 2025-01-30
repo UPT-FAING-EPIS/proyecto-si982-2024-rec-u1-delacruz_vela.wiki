@@ -13,7 +13,7 @@ Este sistema ayudará a:
 - Proporcionar herramientas para la toma de decisiones basadas en datos.
 
 ## Enlaces Rápidos
-- [Visión General del Producto](Visión-Global-del-Producto)
+- [Visión General del Producto](Visión-General-del-Producto)
 - [Roadmap](Roadmap)
 - [Características del Producto](Características-del-Producto)
 - [Requisitos](Requisitos)
