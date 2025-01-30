@@ -15,3 +15,11 @@ El sistema se visualiza como una herramienta esencial para mejorar la eficiencia
 ## Definiciones y Siglas
 - **SGED**: Sistema de Gestión y Evaluación de Docentes.
 - **UNJBG**: Universidad Nacional Jorge Basadre Grohmann.
+
+## Páginas de la Wiki
+- [Home](#)
+- [Requerimientos](#)
+- [Roadmap](#)
+- [Instalación](#)
+- [Uso](#)
+- [Contribución](#)
