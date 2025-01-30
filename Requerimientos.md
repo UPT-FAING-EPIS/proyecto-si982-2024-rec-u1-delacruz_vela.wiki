@@ -21,3 +21,5 @@
 - [Instalación](Instalación)
 - [Uso](Uso)
 - [Contribución](Contribución)
+- [Estándares y Normativas](Estandares-y-Normativas)
+- [Conclusiones y Recomendaciones](Conclusiones-y-Recomendaciones)
