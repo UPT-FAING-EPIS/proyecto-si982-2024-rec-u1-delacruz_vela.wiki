@@ -23,3 +23,5 @@ El sistema se visualiza como una herramienta esencial para mejorar la eficiencia
 - [Instalación](Instalación)
 - [Uso](Uso)
 - [Contribución](Contribución)
+- [Estándares y Normativas](Estandares-y-Normativas)
+- [Conclusiones y Recomendaciones](Conclusiones-y-Recomendaciones)
